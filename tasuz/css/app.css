@@ -768,15 +768,6 @@ main .seo-copy h2 {
 .seo-toggle:hover { opacity: .7; }
 .seo-toggle img { width: 24px; height: 24px; transition: transform .2s ease; }
 .seo-section.is-expanded .seo-toggle img { transform: rotate(180deg); }
-.contact-section { position: relative; isolation: isolate; display: flex; min-height: 100vh; min-height: 100svh; align-items: flex-start; overflow: hidden; padding: 100px 80px; color: var(--ink); background: var(--yellow); }
-.contact-art { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.contact-copy { width: min(625px,100%); margin: 0; }
-.contact-copy h2 { max-width: 625px; margin: 0 0 24px; color: var(--ink); font-family: Inter,Arial,sans-serif; font-size: 40px; font-style: normal; font-weight: 800; line-height: 1.25; letter-spacing: 0; text-transform: none; }
-.contact-copy h2 span, .contact-subtitle span { color: var(--white,#fff); }
-.contact-copy .contact-subtitle { margin: 0 0 32px; color: var(--ink); font-family: Inter,Arial,sans-serif; font-size: 28px; font-style: normal; font-weight: 600; line-height: 1.3; }
-.contact-copy > p:not(.contact-subtitle) { max-width: 625px; margin: 0 0 32px; color: var(--ink); font-family: Inter,Arial,sans-serif; font-size: 18px; font-style: normal; font-weight: 400; line-height: 1.6; }
-.contact-copy .button-yellow { display: inline-flex; padding: 8px 24px; justify-content: center; align-items: center; gap: 10px; border: 0; color: var(--ink); background: var(--white,#fff); font-family: Inter,Arial,sans-serif; font-size: 15px; font-style: normal; font-weight: 600; line-height: 1.6; text-transform: uppercase; }
-.contact-copy .button-yellow:hover { color: var(--yellow); background: var(--ink); }
 .map-section { padding: 0; background: transparent; }
 .map-frame { min-height: 520px; height: 60vh; overflow: hidden; background: #dedede; }
 .map-frame iframe { filter: grayscale(1); }
@@ -799,8 +790,6 @@ main .seo-copy h2 {
 .footer-bottom { min-height: 80px; display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid rgba(255,255,255,.2); color: #fff; opacity: .7; font-family: Inter,Arial,sans-serif; font-size: 16px; font-weight: 400; line-height: 1.6; }
 .footer-bottom a:hover { color: var(--yellow); }
 @media (max-width: 1199px) {
- .contact-section { padding: 80px 40px; }
- .contact-art { object-position: 57% center; }
  .footer-main { grid-template-columns: 1fr 2fr 1.5fr 1.5fr; gap: 20px; }
  .footer-links { gap: 12px 16px; }
  .footer-contacts address,.footer-contacts a { font-size: 16px; }
@@ -811,12 +800,6 @@ main .seo-copy h2 {
  .seo-copy { grid-column: 1; }
  .seo-copy h3 { font-size: 24px; }
  .seo-text { max-height: 180px; font-size: 16px; }
- .contact-section { min-height: 100vh; min-height: 100svh; padding: 28px 20px; }
- .contact-art { top: auto; height: 48%; object-fit: contain; object-position: center bottom; }
- .contact-copy { width: 100%; }
- .contact-copy h2 { margin-bottom: 14px; font-size: clamp(28px,8vw,40px); }
- .contact-copy .contact-subtitle { margin-bottom: 16px; font-size: clamp(20px,5.5vw,28px); }
- .contact-copy > p:not(.contact-subtitle) { margin-bottom: 18px; font-size: 16px; }
  .map-frame { height: 55vh; min-height: 360px; }
  .site-footer { padding-top: 36px; }
  .footer-main { grid-template-columns: 1fr 1fr; gap: 32px 20px; padding-bottom: 32px; }
@@ -831,17 +814,11 @@ main .seo-copy h2 {
  .footer-bottom { min-height: 0; flex-direction: column; align-items: flex-start; padding-block: 18px; font-size: 13px; }
 }
 
-/* Keep the form title black despite the legacy light-section rule. */
-.contact-section .contact-copy h2 { color: var(--ink); }
-
 @media (max-width: 767px) {
   html, body { overflow-x: clip; }
 }
 
-/* Exact dimensions and typography requested for the form, news, and footer. */
-.contact-section .contact-copy .contact-subtitle { color: var(--ink); font-family: Inter,Arial,sans-serif; font-size: 28px; font-style: normal; font-weight: 600; line-height: 1.3; }
-.contact-section .contact-copy .contact-subtitle span { color: var(--white,#fff); }
-.contact-section .contact-copy > p:not(.contact-subtitle) { font-size: 18px; line-height: 1.6; }
+/* Exact dimensions and typography requested for the news and footer. */
 .news-copy h3 { display: -webkit-box; min-height: 0; overflow: hidden; color: var(--ink); font-family: Inter,Arial,sans-serif; font-size: 28px; font-style: normal; font-weight: 600; line-height: 1.3; text-overflow: ellipsis; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
 .brand-footer { width: 116px; height: 60px; max-width: none; flex: 0 0 116px; }
 .brand-footer img { width: 116px; height: 60px; object-fit: contain; }
@@ -853,33 +830,18 @@ main .seo-copy h2 {
   .social-links { margin-top: auto; }
 }
 @media (max-width: 767px) {
-  .contact-section .contact-copy .contact-subtitle { font-size: 28px; }
-  .contact-section .contact-copy > p:not(.contact-subtitle) { font-size: 18px; }
   .brand-footer { width: 116px; height: 60px; }
   .brand-footer img { width: 116px; height: 60px; }
   .social-links a { width: 40px; height: 40px; flex-basis: 40px; }
   .social-links a img { width: 40px; height: 40px; }
 }
 
-/* Use the supplied form artwork as the single visible copy on desktop. */
-.contact-copy { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.contact-action { position: absolute; top: 37.96%; left: 4.17%; width: 10.2%; height: 3.8%; min-height: 0; padding: 0; border: 0; color: transparent; background: transparent; font-size: 0; }
-.contact-action:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-@media (max-width: 767px) {
-  .contact-action,
-  .contact-action:focus-visible { color: var(--ink) !important; background: var(--white) !important; border-color: transparent !important; }
-  .contact-action:hover,
-  .contact-action:active { color: var(--yellow) !important; background: var(--ink) !important; border-color: transparent !important; }
-}
 .product-card:hover .product-info dd a, .product-card:focus-within .product-info dd a { color: var(--ink); opacity: .7; }
 .hero-shade { background: none; }
 .site-header { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
 .site-header.is-scrolled { background: rgba(45,45,45,.94); }
 
 @media (max-width: 767px) {
-  .contact-art { left: auto; right: 0; width: 200%; max-width: none; height: 48%; object-fit: cover; object-position: right center; }
-  .contact-copy { position: relative; width: 100%; height: auto; overflow: visible; clip-path: none; white-space: normal; }
-  .contact-action { position: relative; top: auto; left: auto; width: auto; height: auto; min-height: 42px; display: inline-flex; margin-top: 0; padding: 8px 24px; color: var(--ink); background: var(--white); font-size: 15px; }
   .hero-shade { background: none; }
 }
 
@@ -1014,16 +976,6 @@ main .map-frame { height: 455px; min-height: 455px; }
 .catalog-label { min-width: 0; height: 80px; align-self: center; flex: 1 1 0; overflow-wrap: anywhere; word-break: normal; line-height: 1.25; }
 .catalog-icon, .catalog-icon img { width: 100px; height: 80px; }
 .catalog-icon { flex: 0 0 100px; }
-.contact-art { object-position: left center; }
-@media (min-width: 768px) {
-  .contact-action { width: 18%; height: 6.8%; }
-}
-@media (max-width: 767px) {
-  .contact-section { flex-direction: column; align-items: flex-start; }
-  .contact-art { object-position: right center; }
-  .contact-action { width: auto; height: auto; min-height: 42px; margin-top: 0; padding: 8px 24px; }
-}
-
 /* Scroll stacks pin the outgoing panel while the next full section moves over it. */
 .scroll-stack { position: relative; isolation: isolate; }
 .stack-panel { position: sticky; top: 0; z-index: 1; }
@@ -1031,31 +983,6 @@ main .map-frame { height: 455px; min-height: 455px; }
 .scroll-stack-products,
 .scroll-stack-service,
 .scroll-stack-contact { display: flow-root; }
-
-/* The form artwork contains a button; this HTML link covers it and keeps its hover usable. */
-.contact-action,
-.contact-action:hover,
-.contact-action:active,
-.contact-action:focus-visible {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 14.3%;
-  width: 19.1svh;
-  height: 3.9%;
-  min-height: 0;
-  padding: 0 8px;
-  border: 0;
-  color: transparent;
-  background: transparent;
-  font-size: 0;
-  line-height: 1.6;
-  text-align: center;
-  transition: color .22s ease, background-color .22s ease;
-}
-.contact-action:hover,
-.contact-action:active { color: var(--yellow); background: var(--ink); font-size: 15px; }
-.contact-action:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
 /* The form, map, and pinned footer follow the original scroll sequence. */
 main { position: relative; z-index: 1; }
@@ -1067,23 +994,6 @@ main { position: relative; z-index: 1; }
 .map-section { position: relative; z-index: 1; padding: 0; }
 .map-frame { height: 455px; min-height: 455px; }
 .section-partners { padding: 0 0 120px; }
-
-@media (max-width: 767px) {
-  .contact-action,
-  .contact-action:hover,
-  .contact-action:active,
-  .contact-action:focus-visible {
-    width: auto;
-    height: auto;
-    min-height: 42px;
-    padding: 8px 24px;
-    color: var(--ink);
-    background: var(--white);
-    font-size: 15px;
-  }
-  .contact-action:hover,
-  .contact-action:active { color: var(--yellow); background: var(--ink); }
-}
 
 @media (prefers-reduced-motion: reduce) {
   .stack-panel { position: relative; top: auto; }
@@ -1112,4 +1022,119 @@ main { position: relative; z-index: 1; }
 @media (min-width: 821px) and (max-width: 899px) {
   .footer-main { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px 20px; }
   .footer-contacts { grid-column: 1 / -1; }
+}
+
+/* Contact form: separate HTML content over the supplied background image. */
+.contact-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  display: flex;
+  align-items: flex-start;
+  padding: 100px 80px;
+  overflow: hidden;
+  color: var(--ink);
+  background: var(--yellow);
+}
+.contact-section .contact-art {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+}
+.contact-section .contact-copy {
+  position: relative;
+  z-index: 1;
+  width: 625px;
+  max-width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  overflow: visible;
+  clip-path: none;
+  white-space: normal;
+}
+.contact-section .contact-copy h2 {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  color: var(--white);
+  font-family: Inter, Arial, sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.contact-section .contact-copy h2 span { display: block; }
+.contact-section .contact-copy h2 span + span { color: var(--ink); }
+.contact-section .contact-copy .contact-subtitle {
+  margin: 0;
+  color: var(--ink);
+  font-family: Inter, Arial, sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.contact-section .contact-copy .contact-subtitle span { color: var(--white); }
+.contact-section .contact-copy > p:not(.contact-subtitle) {
+  max-width: none;
+  margin: 0;
+  color: var(--ink);
+  font-family: Inter, Arial, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.contact-section .contact-action,
+.contact-section .contact-action:hover,
+.contact-section .contact-action:active {
+  position: static;
+  width: auto;
+  height: auto;
+  min-height: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 8px 24px;
+  border: 0;
+  color: var(--ink);
+  background: var(--white);
+  font-family: Inter, Arial, sans-serif;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color .22s ease, background-color .22s ease;
+}
+.contact-section .contact-action:hover,
+.contact-section .contact-action:active { color: var(--yellow); background: var(--ink); }
+.contact-section .contact-action:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+@media (max-width: 767px) {
+  .contact-section {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 40px 20px;
+  }
+  .contact-section .contact-art { object-position: 60% center; }
+  .contact-section .contact-copy { width: 100%; gap: 24px; }
+  .contact-section .contact-copy h2 { font-size: clamp(30px, 8vw, 40px); }
+  .contact-section .contact-copy .contact-subtitle { font-size: clamp(21px, 5.5vw, 28px); }
+  .contact-section .contact-copy > p:not(.contact-subtitle) { font-size: 16px; }
 }
