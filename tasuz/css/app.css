@@ -1054,7 +1054,7 @@ main .map-frame { height: 455px; min-height: 455px; }
   transition: color .22s ease, background-color .22s ease;
 }
 .contact-action:hover,
-.contact-action:active { color: transparent; background: transparent; }
+.contact-action:active { color: var(--yellow); background: var(--ink); font-size: 15px; }
 .contact-action:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
 /* The form, map, and pinned footer follow the original scroll sequence. */
