@@ -1,0 +1,27 @@
+.stats-wrap{background:white;padding:0 48px 48px}
+.stats{border-radius:40px;background:radial-gradient(ellipse at 70% 46%,#234659,transparent 62%),#132d3e;color:white;overflow:hidden}
+.stats-inner{position:relative;isolation:isolate;margin:auto;width:min(1368px,100% - 48px);height:620px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:center}
+.stats .map{position:absolute;width:68%;height:auto;right:-5%;top:0;z-index:-1}
+.stats-copy{grid-column:span 4;align-self:start;padding-top:130px}
+.stats-copy h2{margin:0;font:bold 54px/1.1 Muller,sans-serif;letter-spacing:-.035em}
+.stats-copy p{margin:22px 0 38px;max-width:380px;font-size:23px;line-height:1.4;text-wrap:pretty}
+.stats-copy button{display:flex;align-items:center;gap:16px;height:60px;border-radius:12px;padding:3px 24px 0;border:1px solid #ffffffa0;color:white;font-weight:700;cursor:pointer;transition:background-color .24s,color .24s}
+.stats-copy button svg{width:24px;height:24px;transform:rotate(-45deg);transition:transform .24s,color .24s}
+.stats-copy button:is(:hover,:focus-visible){background:white;color:#132d3e}
+.stats-copy button:is(:hover,:focus-visible) svg{transform:rotate(0);color:#B5A742}
+.stats-data{grid-column:6/13;display:grid;grid-template-columns:44% 56%;row-gap:85px;align-content:start;padding-top:118px;align-self:stretch}
+.metric strong{display:flex;align-items:center;font-size:clamp(68px,5vw,88px);letter-spacing:-.04em;line-height:1.08;white-space:nowrap}
+
+.metric span{display:block;font-size:22px;line-height:1.25;margin-top:8px}
+.stats-data small{grid-column:span 2;font:16px/1.4 Muller,sans-serif;color:#d1dce3;margin-top:-19px}
+@media(max-width:1460px){.stats-copy h2{font-size:44px}.metric span{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.stats-copy button svg{transition:none}}
+
+.stats .halo{transform-box:fill-box;transform-origin:center}
+@media(prefers-reduced-motion:no-preference){
+.stats.is-ready .halo{animation:humoPulse 8.4s ease-in-out infinite;animation-delay:calc(var(--step)*.6s)}
+@keyframes humoPulse{
+  0%,14%,100%{transform:scale(1);opacity:.08}
+  6%{transform:scale(1.75);opacity:.36}
+}
+}

@@ -1,0 +1,212 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>HUMO — первый экран</title><meta name="robots" content="noindex,nofollow"><style>
+#screen-note{display:none}
+@media (width < 360px),(480px < width < 1200px){
+ html,body{overflow:auto!important;background:#f6f5f1!important;padding:0!important;margin:0!important}
+ body>*:not(#screen-note),body::before,body::after{display:none!important}
+ #screen-note{display:grid;align-content:center;justify-items:center;gap:20px;text-align:center;min-height:100dvh;padding:28px;box-sizing:border-box;color:#132d3e;font:18px/1.5 Muller,sans-serif}
+ #screen-note img{width:92px;height:auto}
+ #screen-note p{margin:0;max-width:505px;font:inherit;color:inherit}
+ #screen-note p:last-child{color:#465c6a;font-size:16px}
+}
+</style>
+<style>
+@font-face{font-family:Muller;src:url('ofont.ru_Muller.ttf')}
+@font-face{font-family:Muller;src:url('ofont.ru_Muller (1).ttf');font-weight:700}
+*{box-sizing:border-box}
+body{margin:0;background:#191e25;color:white;font:18px Muller,sans-serif}
+main{height:100vh;height:100dvh;position:relative;isolation:isolate;overflow:hidden;--w:min(1368px,100vw - 144px);--pad:clamp(20px,3.2vh,44px);--head:clamp(76px,9.3vh,108px);--tile:clamp(114px,14.4vh,168px);--gap:clamp(16px,2vh,32px);padding:var(--pad) 0 clamp(26px,5.6vh,76px);display:flex;flex-direction:column;align-items:center;background:radial-gradient(ellipse at 38% 50%,#343d49 0%,#272d36 36%,transparent 69%),radial-gradient(ellipse at 75% 108%,#746249,transparent 40%),linear-gradient(115deg,#191d24,#202630 52%,#171920)}
+main:before{content:'';position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse 27% 19% at 24% 94%,#a48b6338,transparent),radial-gradient(ellipse 25% 20% at 72% 6%,#dadbe51f,transparent)}
+.scene{position:absolute;z-index:-1;width:min(calc(var(--w)*.697),87vh);top:calc(50% - var(--tile)*.14);left:calc(50% + var(--w)*.257);transform:translate(-50%,-50%);mask-image:linear-gradient(90deg,transparent,black 24%,black 91%,transparent),linear-gradient(transparent,black 7%,black 81%,transparent);mask-composite:intersect}
+.glass main{background:#132D3E}
+.glass main:before{background:radial-gradient(ellipse 34% 23% at 72% 99%,#f3b96162,transparent),radial-gradient(ellipse 22% 16% at 49% 88%,#daa86938,transparent),radial-gradient(ellipse 25% 20% at 72% 6%,#dadbe51f,transparent)}
+.glass .original{display:none}
+.glass .petrol{display:block;mask-image:linear-gradient(90deg,transparent,black 12%,black 96.5%,transparent),linear-gradient(transparent,black 7%,black 84%,transparent),radial-gradient(ellipse 16% 32% at 103% 80%,transparent 22%,black 99%);mask-composite:intersect}
+header,.actions,article{width:var(--w)}
+header,nav,.tools,.tools span,.cta,.cta button{display:flex;align-items:center}
+header{height:var(--head);justify-content:space-between;position:relative;flex:none}
+header:before{content:'';position:absolute;inset:0 -30px;border-radius:22px;z-index:-1}
+header:before,.tile{background:#303741;border:1px solid #ffffff12}
+.glass header:before{background:linear-gradient(115deg,#ffffff24,#ffffff0b 60%,#ffffff19);border:1px solid #ffffff42;box-shadow:inset 0 1px 0 #ffffff21,0 14px 35px #03071221;backdrop-filter:blur(26px) saturate(132%)}
+.logo{height:57%;border-radius:5%}
+nav{gap:clamp(18px,1.56vw,32px);white-space:nowrap}
+nav span,.tools span{padding-top:3px}
+.tools{gap:clamp(15px,1.16vw,24px)}
+.tools span{gap:7px}
+.tools .hotline{display:inline-flex;align-items:center;justify-content:center;gap:5px;width:94px;height:36px;border-radius:99px;background:#b5a742;color:white;font:700 18px/1 Muller,sans-serif;padding-top:2px;text-decoration:none;flex:none}
+.tools .hotline svg{width:22px;height:22px;margin-top:-2px;color:#f1e19b}
+svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.65;flex:none}
+.tools span svg{margin-top:-3px;width:20px}
+.tools span:last-child svg{width:14px}
+article{flex:1;display:flex;justify-content:center;flex-direction:column;padding-bottom:3vh;align-items:start}
+h1{font-size:min(72px,calc(var(--w)*.053),7.9vh);line-height:1.045;letter-spacing:-.034em;margin:0;font-weight:700}
+p{font-size:clamp(20px,2.23vh,24px);line-height:1.38;color:#e2e5eb;margin:clamp(16px,2.4vh,30px) 0 clamp(24px,3.6vh,44px);max-width:min(556px,calc(var(--w)*.48));text-wrap:balance}
+button{color:inherit;font:inherit;background:none;border:none}
+.cta{gap:16px}
+.cta button{height:60px;border-radius:12px;padding:3px 28px 0;font-size:18px;font-weight:bold;border:1px solid #ffffff99;justify-content:center;gap:17px}
+.cta button:first-child{color:#20242a;background:linear-gradient(105deg,#f9e7b2,#eac77f);border:none}
+.cta svg{width:20px;margin-top:-3px;stroke-width:2}
+.actions{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.tile{height:var(--tile);border-radius:22px;display:flex;text-align:left;justify-content:space-between;flex-direction:column;padding:clamp(20px,2.65vh,32px);font-weight:700;font-size:18px;letter-spacing:-.01em}
+.tile div{display:flex;justify-content:space-between;width:100%}
+.tile svg:first-child{color:#f2d99c;width:clamp(30px,3.6vh,42px);height:auto;stroke-width:1.35}
+.tile svg:last-child{color:#233745}
+.glass .tile{background:#ffffff18;border:1px solid #dcc97360;backdrop-filter:blur(26px);transition:background-color .24s,border-color .24s}
+.glass .tile svg:first-child{color:#e2d075}
+.glass .tile:is(:hover,:focus-visible){background-color:#263945;border-color:transparent}
+.glass .tile:is(:hover,:focus-visible) svg:last-child path{transform:rotate(0);stroke:#f1e19b}
+@media(prefers-reduced-motion:reduce){.glass .tile{transition:none}}
+@media(max-width:1500px){.scene{left:75%;width:min(64vw,88vh)}nav{gap:17px}.tools{gap:14px}.tile{font-size:18px}.actions{gap:16px}header:before{inset:0 -20px}}
+@media(max-width:1320px){main{--w:calc(100vw - 120px)}nav{gap:14px}.tools{gap:12px}.tile{padding:20px}}
+@media(max-width:1230px){nav,.tools{gap:12px}.tools>svg:nth-of-type(2),.tools>svg:nth-of-type(3){display:none}}
+@media(max-width:1120px){nav span:nth-last-child(-n+2){display:none}}
+@media(min-width:2100px) and (min-height:1250px){.scene{width:min(55vw,70vh,1080px);left:calc(50% + 430px)}}
+.burger{display:none}
+@media(max-width:767px){
+main{--w:min(100vw - 32px,460px);--head:60px;--art:min(100vw,450px,clamp(234px,calc(100svh - 417px),450px));height:auto;padding:16px 0 36px}
+.intro{display:flex;flex-direction:column;align-items:center;min-height:100dvh;width:100%;margin-top:-16px;padding-top:16px;box-sizing:border-box}
+.glass main:before{background:radial-gradient(ellipse 52% 18% at 64% 94%,#e6b26044,transparent),radial-gradient(ellipse 60% 14% at 85% 5%,#ffffff13,transparent)}
+header{padding:0 12px 0 14px;z-index:2}
+header:before{inset:0;border-radius:16px}
+.logo{height:36px}
+nav,.tools span:last-child{display:none}
+.tools{margin-left:auto;gap:20px}
+
+.tools span svg{width:18px}
+.burger{display:grid;place-items:center;width:44px;height:44px;margin-right:-8px;margin-left:9px;cursor:pointer}
+header.open nav{display:grid;position:absolute;top:calc(100% + 6px);left:0;right:0;gap:0;background:#203c50fa;padding:12px 18px;border-radius:16px;box-shadow:0 14px 38px #06152188}
+nav span{padding:14px 0;border-bottom:1px solid #ffffff1f}
+article{flex:none;align-items:flex-start;padding:clamp(24px,calc(12svh - 52px),58px) 0 0}
+h1{font-size:clamp(36px,10vw,46px);line-height:1.07}
+p{font-size:16px;line-height:1.45;max-width:100%;text-wrap:pretty;margin:20px 0 28px}
+.cta{width:100%;flex-direction:column;gap:10px}
+.cta button{width:100%;height:54px;gap:12px;padding:3px 12px 0}
+.cta button+button{border:none;height:44px;font-weight:400}
+.scene{position:relative;order:2;top:auto;left:auto;transform:translateX(-3%);width:var(--art);height:auto;margin:auto 0 calc(var(--art)*-.044);flex:none}
+.actions{grid-template-columns:1fr;gap:16px;margin-top:24px}
+.tile{height:auto;min-height:96px;position:relative;flex-direction:row;align-items:center;justify-content:start;gap:18px;padding:22px 46px 22px 22px;border-radius:20px;font-size:18px;line-height:1.2}
+.tile div{width:auto}
+.tile svg:first-child{width:30px}
+.tile svg:last-child{position:absolute;right:20px;top:calc(50% - 12px)}
+@media(max-height:740px){p{margin:14px 0 20px;line-height:1.35}.cta{gap:4px}.cta button{height:50px}}
+}
+@media(min-width:768px){.intro{display:contents}}
+
+:is(.cta button,.tile div,.product-card button) svg:last-child{width:24px;height:24px;stroke-width:1.8}
+:is(.cta button,.tile div,.product-card button) svg:last-child path{transform-origin:12px 12px;transform:rotate(-45deg);transition:transform .24s ease,stroke .24s ease;stroke:currentColor}
+:is(.cta button,.product-card):is(:hover,:focus-within) svg:last-child path,.tile:is(:hover,:focus-visible) svg:last-child path{transform:rotate(0deg);stroke:#B5A742}
+.tile,.cta button,.product-card button{cursor:pointer}
+@media(prefers-reduced-motion:reduce){:is(.cta button,.tile div,.product-card button) svg:last-child path{transition:none}}
+.cta button:first-child,.product-card:first-child button{background-color:white;transition:box-shadow .24s ease}
+.cta button:first-child:is(:hover,:focus-visible),.product-card:first-child:is(:hover,:focus-within) button{box-shadow:inset 0 0 0 60px white;background-color:white}
+</style><link rel="stylesheet" href="products.css">
+<main><div class="intro"><img class="scene original" src="scene.png" alt=""><img class="scene petrol" src="scene-petrol.png" alt="" hidden><div class="header-space" aria-hidden="true"></div><header><img class="logo" src="logo.png" alt="HUMO"><nav><a href="#solutions">Бизнесу</a><a href="#partners">Банкам и партнёрам</a><a href="https://humocard.uz/ru/card-holders/">Держателям карт</a><a href="https://humocard.uz/ru/press_center/adverts/">Безопасность</a><a href="#news">Новости</a><a href="#about">О компании</a></nav><div class="tools"></div></header>
+<article><h1>HUMO —<br>платёжная система<br>Узбекистана</h1>
+<p>Помогаем бизнесу принимать платежи, банкам&nbsp;— выпускать карты, а людям&nbsp;— оплачивать покупки и поездки</p>
+<div class="cta"><button>Решения для бизнеса</button><button>Банкам и партнёрам</button></div></article></div>
+<div class="actions"></div></main><link rel="stylesheet" href="stats.css"><section class="solutions" id="solutions"><h2>Решения для каждого</h2><div class="catalogue"><div class="product-card"><small>Бизнесу</small><h3>Приём платежей</h3><p>Терминалы для кассы и выездной торговли</p><button>Подобрать терминал<svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><div class="art"></div></div><div class="product-card"><small>Банкам и платёжным организациям</small><h3>Подключение к HUMO</h3><p>Условия участия и документы</p><button>Стать участником<svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><div class="art"></div></div><div class="product-card"><small>Держателям карт</small><h3>Карты HUMO</h3><button aria-label="Как получить карту"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><div class="art"></div></div><div class="product-card"><small>Аксессуары</small><h3>Кольца и стикеры</h3><button aria-label="Выбрать аксессуар"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><div class="art"></div></div><div class="product-card"><small>Оплата телефоном</small><h3>HUMOPay</h3><button aria-label="Как настроить HUMOPay"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><div class="art"></div></div><div class="product-card"><small>Оборудование</small><h3>HumoTech</h3><button aria-label="Смотреть оборудование"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><div class="art"></div></div></div></section>
+<script>
+const icon=d=>'<svg viewBox="0 0 24 24"><path d="'+d+'"/></svg>'
+const phone='M5 3h3l2 5-2.3 2.3a15 15 0 0 0 6 6L16 14l5 2v3c0 1.3-1 2-2 2C11 21 3 13 3 5c0-1 1-2 2-2ZM15 3h6v6m0-6-6 6'
+document.querySelector('.tools').innerHTML='<a class="hotline" href="tel:1114" aria-label="Позвонить 1114">'+icon(phone)+'1114</a>'+icon('M17.5 10a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5')+icon('M1 12Q12-5 23 12Q12 29 1 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0')+icon('M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z')+'<span>RU'+icon('M5 9l7 7 7-7')+'</span>'
+document.querySelector('.cta button').innerHTML+=icon('M3 12h17m-7-7 7 7-7 7')
+const items=[['Найти документ','M12 21H5a2 2 0 0 1-2-2V4q0-2 2-2h9l5 5v3M13 2v6h6M7 11h5m-5 4h2M20 16a4 4 0 1 1-8 0 4 4 0 1 1 8 0m-1 3 3 3'],['Посмотреть тарифы','M3 4h17q1 0 1 1v14q0 1-1 1H4q-2 0-2-2V6q0-2 1-2ZM2 9h19M6 14h3m-3 3h2m5 0 5-5m-5 .2h.1m5 4.8h.1'],['Получить терминал','M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2ZM8 6h8v5H8ZM8 15h1m3 0h.2m3 0h1M8 18h1m3 0h.2m3 0h1'],['Отправить обращение','M6 3h12q4 0 4 4v8q0 4-4 4h-8l-6 3v-4q-2-1-2-4V7q0-4 4-4ZM7 9h10M7 13h6']]
+document.querySelector('.actions').innerHTML=items.map(([name,d])=>'<button class="tile"><div>'+icon(d)+icon('M3 12h17m-7-7 7 7-7 7')+'</div>'+name+'</button>').join('')
+const header=document.querySelector('header'), menu=document.createElement('button')
+menu.className='burger';menu.setAttribute('aria-label','Меню');header.append(menu)
+function toggleNav(open){header.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.innerHTML=icon(open?'M5 5L19 19M5 19L19 5':'M2 5H22M2 12H22M2 19H22')}
+toggleNav(false);menu.onclick=()=>toggleNav(!header.classList.contains('open'))
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleNav(false)})
+function mode(){document.body.classList.toggle('glass',location.hash!=='#solid')}
+mode();onhashchange=mode;onkeydown=e=>{if(e.key==='1'||e.key==='2')location.hash=e.key==='2'?'glass':'solid'}
+document.querySelector('.cta button').onclick=()=>document.querySelector('#solutions').scrollIntoView({behavior:'smooth'})</script><!--
+  Утверждённые правки макета
+  • В описаниях первого экрана и блока «HUMO в цифрах» убраны точки в конце.
+  • Иллюстрация банка уменьшена и отделена от текста.
+  • «HUMO в цифрах» оформлен как карточка с отступами по 48 px по бокам и снизу.
+    Радиус углов 40 px. Контент остаётся на общей сетке шириной 1368 px.
+  • У показателя «50+» убран значок глобуса.
+  • Непрозрачность точек карты снижена до 55 %. После остановки счётчиков
+    светлые подложки точек пульсируют по очереди с интервалом 0,6 с.
+    При включённом ограничении движения карта остаётся статичной.
+--><div class="stats-wrap"><section class="stats" id="numbers"><div class="stats-inner">
+<svg class="map" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="870" height="600" viewBox="-10 -10 880 620"><path d="M767 235L769 233L772 232L777 235L781 238L782 239L782 241L772 246L766 249L763 250L762 250L760 257L756 258L751 260L748 263L742 270L728 281L728 283L729 285L734 286L740 289L743 292L752 288L754 289L757 292L759 302L763 304L768 306L771 307L776 309L781 310L785 309L790 311L791 310L792 296L796 299L798 299L800 297L801 295L802 290L801 285L803 283L804 283L805 283L806 285L806 289L809 290L811 292L812 295L814 298L815 306L819 307L824 308L827 307L829 308L830 312L830 315L831 318L832 319L836 317L840 317L843 318L847 321L853 328L855 328L863 329L865 330L868 330L872 329L879 331L879 332L878 334L861 343L859 346L856 350L852 352L850 352L842 348L841 349L840 351L840 352L842 356L841 359L839 360L834 359L833 358L833 357L831 357L828 358L822 364L820 368L819 370L816 371L813 372L810 375L805 377L804 375L803 373L802 373L800 373L797 373L793 371L789 369L786 368L775 369L770 370L768 371L765 372L752 374L750 373L748 369L746 366L743 364L739 363L738 361L738 360L738 358L739 357L747 349L755 343L755 342L756 341L757 339L757 337L752 335L751 333L753 332L753 331L749 326L742 318L740 317L738 318L735 325L734 327L726 332L719 335L708 341L704 343L702 343L700 341L694 335L689 333L686 335L684 338L684 344L681 348L679 349L684 365L683 367L679 368L682 374L680 375L674 373L666 372L650 375L649 376L649 378L650 379L657 379L664 378L666 379L667 381L666 383L663 383L658 384L658 385L657 387L659 390L661 393L661 394L661 395L660 395L658 394L657 394L656 396L656 397L655 399L652 398L650 399L648 405L647 412L643 417L641 419L637 420L633 419L630 418L621 417L612 415L603 413L594 418L591 420L590 423L588 424L584 439L584 441L587 442L598 445L599 447L600 448L601 455L602 456L605 457L611 457L615 456L619 457L622 458L624 461L625 463L620 478L620 484L622 491L624 498L630 504L634 507L635 509L635 512L635 516L632 521L629 526L626 528L622 535L618 543L610 553L608 558L607 575L605 580L604 578L602 576L597 576L594 576L592 573L589 574L582 577L576 576L570 569L557 566L542 568L541 560L541 551L542 538L547 528L547 526L546 525L544 523L535 520L532 519L529 516L524 512L520 510L514 507L508 505L504 507L501 508L498 508L495 507L484 500L468 487L455 478L447 474L445 472L440 468L429 457L421 459L411 452L401 445L399 443L388 430L377 422L365 413L357 407L344 397L338 391L336 389L334 385L330 365L326 356L321 351L316 341L312 327L309 318L306 313L301 308L293 303L285 301L283 301L281 302L280 302L277 306L272 307L269 307L266 305L257 304L253 303L248 303L235 305L232 305L219 296L214 292L213 291L213 287L215 283L216 279L215 276L213 272L213 268L215 266L218 266L219 265L219 263L217 261L215 258L207 255L206 253L207 252L208 250L208 247L208 243L209 240L209 239L208 237L206 236L202 232L197 231L181 231L176 230L172 227L168 219L166 217L164 216L160 216L155 215L152 213L144 206L137 199L134 205L131 207L125 206L120 205L118 206L115 209L115 211L118 212L122 216L128 224L131 228L132 230L131 231L130 232L129 232L127 232L126 230L126 228L124 224L122 222L119 221L116 220L111 219L109 218L106 220L104 223L103 229L100 236L98 239L91 240L76 241L71 243L68 246L62 255L58 257L54 261L55 274L57 289L60 293L62 294L62 296L61 297L59 299L57 302L54 302L49 301L45 300L30 299L17 298L4 298L4 282L4 266L4 251L4 235L4 220L4 204L4 188L4 173L4 157L4 142L4 126L4 110L4 95L4 79L4 64L4 48L10 46L18 44L26 41L35 38L45 35L54 33L65 29L73 27L80 25L90 22L105 18L113 15L122 13L130 11L135 10L141 13L148 18L155 22L162 27L169 31L176 35L183 40L191 44L198 49L205 53L212 58L219 62L226 67L233 71L240 76L247 80L254 85L261 89L263 92L265 99L268 104L274 110L280 116L287 124L292 129L297 135L305 144L311 150L315 150L323 149L335 147L343 146L354 144L365 142L373 141L385 142L397 143L405 144L414 144L424 145L429 146L436 146L438 145L444 142L449 139L455 136L459 135L464 139L468 145L473 150L478 155L483 158L489 162L493 170L498 179L502 185L505 192L510 189L515 187L520 184L520 192L519 199L518 210L518 219L516 230L516 238L516 246L516 251L525 252L532 252L541 252L541 259L543 269L544 278L546 286L548 296L549 301L551 307L553 309L557 310L568 309L578 309L585 308L593 308L604 307L607 308L610 307L614 306L617 311L618 313L620 315L623 318L622 322L620 329L620 333L623 336L625 339L632 343L638 345L642 346L646 345L648 343L647 339L645 336L646 331L647 328L651 322L655 317L661 311L667 306L670 302L671 295L676 291L681 288L687 286L689 283L697 277L702 274L708 272L717 268L724 264L731 255L736 250L740 246L744 246L747 249L749 249L750 248L753 244L756 240L758 238L763 238L767 235ZM781 395L778 396L773 395L771 395L772 389L772 388L772 388L771 387L769 385L768 382L769 379L770 377L771 377L774 382L777 384L782 384L779 389L781 394L781 395ZM810 391L808 394L806 393L804 391L805 390L808 389L809 388L810 388L810 391Z" stroke="#8ea9b9" stroke-width="1.6" stroke-opacity=".3" fill="#55768c" fill-opacity=".13"/><circle cx="189" cy="260" class="halo" style="--step:0" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="189" cy="260" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="241" cy="282" class="halo" style="--step:1" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="241" cy="282" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="434" cy="261" class="halo" style="--step:2" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="434" cy="261" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="483" cy="292" class="halo" style="--step:3" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="483" cy="292" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="565" cy="399" class="halo" style="--step:4" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="565" cy="399" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="504" cy="466" class="halo" style="--step:5" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="504" cy="466" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="581" cy="490" class="halo" style="--step:6" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="581" cy="490" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="613" cy="384" class="halo" style="--step:7" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="613" cy="384" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="657" cy="354" class="halo" style="--step:8" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="657" cy="354" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="681" cy="299" class="halo" style="--step:9" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="681" cy="299" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="804" cy="320" class="halo" style="--step:10" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="804" cy="320" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="838" cy="333" class="halo" style="--step:11" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="838" cy="333" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="811" cy="360" class="halo" style="--step:12" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="811" cy="360" r="3.6" fill="#FFDE99" opacity=".55"/><circle cx="321" cy="260" class="halo" style="--step:13" r="10" fill="#FFEBC0" opacity=".08"/><circle cx="321" cy="260" r="3.6" fill="#FFDE99" opacity=".55"/></svg>
+<div class="stats-copy"><h2>HUMO в цифрах</h2>
+<p>Более 35 миллионов карт HUMO выпущено в Узбекистане</p>
+<button>Где работает HUMO</button></div>
+<div class="stats-data">
+<div class="metric"><strong aria-label="30"><b aria-hidden="true">30</b></strong><span>банков-партнёров</span></div>
+<div class="metric"><strong aria-label="Около 200 тысяч">≈&nbsp;<b aria-hidden="true">200 000</b></strong><span>платёжных терминалов</span></div>
+<div class="metric"><strong aria-label="14"><b aria-hidden="true">14</b></strong><span>регионов Узбекистана</span></div>
+<div class="metric"><strong aria-label="Более 50"><b aria-hidden="true">50</b>+</strong><span>стран для оплаты через Alipay+</span></div>
+<small>Оплата через Alipay+ доступна в приложении ANORBANK с картой HUMO этого банка</small>
+</div></div></section></div>
+<script src="counters.js"></script>
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="motion.css">
+<div class="home">
+<section class="wrap" id="promo" tabindex="0" aria-label="Возможности HUMO" aria-roledescription="Карусель">
+<div class="row"><h2>Возможности HUMO</h2>
+<div class="pager"><button aria-label="Предыдущий слайд"><svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><span aria-live="polite"><b>01</b> / 03</span><button aria-label="Следующий слайд"><svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div></div>
+<div class="slides" aria-live="polite">
+<div class="banner"><div class="picture"></div>
+<div class="copy"><h3>Платите за границей<br>по QR-коду</h3><p>Откройте приложение ANORBANK и оплатите покупку картой HUMO этого банка там, где принимают Alipay+</p><a class="btn primary" href="https://humocard.uz/ru/press_center/news/smartfon-vmesto-nalichnykh-kak-platit-za-granitsey-kartoy-humo-ot-anorbank/">Как платить за границей<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></div>
+<div class="banner" hidden><div class="picture"></div>
+<div class="copy"><h3>Зимняя гонка<br>с HUMO</h3><p>Узнайте, как проходит розыгрыш коллекционных автомобилей Bburago и кто уже выиграл свою модель</p><a class="btn primary" href="https://humocard.uz/ru/press_center/news/zimnyaya-gonka-s-humo-opredeleny-pervye-20-obladateley-kollektsionnykh-modeley-bburago/">Условия и результаты<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></div>
+<div class="banner" hidden><div class="picture"></div>
+<div class="copy"><h3>Sunmi P3 для точек с большим потоком покупателей</h3><p>Принимайте платежи на кассе и на выезде. Терминал поддерживает NFC, 4G и Wi-Fi</p><a class="btn primary" href="https://humocard.uz/ru/business/terminals/">Изучить Sunmi P3<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></div>
+</div></section>
+<section class="wrap" id="partners">
+<h2>Банки-партнёры</h2><p>Выберите банк, чтобы оформить карту HUMO или узнать условия подключения терминала</p>
+<div class="banks">
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/kapitalbank/"><img alt="Kapitalbank" src="bank-0.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/aikb-ipak-y-li/"><img alt="Ipak Yo‘li Bank" src="bank-5.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/ak-alokabank/"><img alt="Aloqabank" src="bank-4.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/akb-hamkorbank/"><img alt="Hamkorbank" src="bank-15.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/akb-asaka/"><img alt="Asakabank" src="bank-1.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/akb-turonbank/"><img alt="Turonbank" src="bank-7.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/ao-anor-bank/"><img alt="ANORBANK" src="bank-27.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/tbc-bank/"><img alt="TBC Bank" src="bank-28.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/ao-uzum-bank/"><img alt="Uzum Bank" src="bank-29.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/akb-infinbank/"><img alt="InfinBANK" src="bank-16.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/chakb-ravnaq-bank/"><img alt="OCTOBANK" src="bank-6.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/tenge-bank/"><img alt="Tenge Bank" src="bank-25.png"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/natsionalnyy-bank-ved-ruz/"><img src="bank-8.png" alt="НБУ"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/akb-sanoat-qurilish-bank/"><img src="bank-10.png" alt="SQB"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/akb-agrobank/"><img src="bank-12.png" alt="Agrobank"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/chakb-orient-finans/"><img src="bank-14.png" alt="Orient Finans"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/akib-ipoteka-bank/"><img src="bank-17.png" alt="Ipoteka Bank"></a>
+<a class="banklink" href="https://humocard.uz/ru/card-holders/banks/ak-narodnyy-bank/"><img src="bank-23.png" alt="Xalq Banki"></a>
+</div><div class="links"><a class="btn" href="https://humocard.uz/ru/banks/">Стать партнёром</a><a class="line" href="https://humocard.uz/ru/card-holders/banks/">Все банки<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></section>
+<section class="wrap" id="about">
+<button class="film" aria-label="Смотреть видео — Путь одного платежа"><i></i><strong>Путь одного платежа</strong><span>02:15</span></button>
+<div><h2>Как работает HUMO</h2><p>Вы прикладываете карту к терминалу, и на экране появляется «Оплачено». Что происходит между этими двумя событиями? Показываем, как HUMO связывает магазин и банки во время платежа</p><a class="line" href="https://humocard.uz/ru/about/">О компании<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></section>
+<section class="wrap" id="news">
+<h2>Что нового в HUMO</h2>
+<div class="row"><div class="filters"><button aria-pressed="true">Все новости</button><button aria-pressed="false">Пресс-релизы</button><button aria-pressed="false">Технические новости</button><button aria-pressed="false">Блог</button><button aria-pressed="false">Тендеры</button></div><a class="line more" href="https://humocard.uz/ru/press_center/news/">Все новости<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<div class="stories" aria-live="polite">
+<a data-category="3" href="https://humocard.uz/ru/press_center/news/zarplatnaya-karta-humo-dopolnitelnye-preimushchestva-dlya-sotrudnikov-i-vozmozhnosti-dlya-biznesa/"><div class="thumb"></div><div><h3>Зарплатная карта HUMO. Что даёт программа Baxtli oylik</h3><p>Работодатели могут подключить зарплатный проект через банк-партнёр. Для сотрудников в программе предусмотрены специальные предложения</p><small>18 декабря 2026 · Для бизнеса</small></div></a>
+<a data-category="1" href="https://humocard.uz/ru/press_center/news/jcb-international-i-humo-podpisali-soglashenie-o-priyeme-kart-jcb-po-vsey-territorii-uzbekistana/"><div class="thumb"></div><div><h3>HUMO и JCB договорились о приёме карт JCB в Узбекистане</h3><p>Сервис заработает после технической интеграции и сертификации</p><small>16 декабря 2026 · Международное сотрудничество</small></div></a>
+<a data-category="4" href="https://humocard.uz/ru/about/tender/obyavlenie-o-provedenii-tendera-na-vybor-podryadchika-po-razrabotke-novogo-korporativnogo-sayta-humo/"><div class="thumb"></div><div><h3>HUMO выбирает разработчика нового сайта</h3><p>Принимаем предложения до 27 декабря. В конкурсной документации собраны требования к проекту и участникам</p><small>22 декабря 2026 · Тендеры</small></div></a>
+<a data-category="3" href="https://humocard.uz/ru/press_center/news/smartfon-vmesto-nalichnykh-kak-platit-za-granitsey-kartoy-humo-ot-anorbank/"><div class="thumb"></div><div><h3>Как платить за границей картой HUMO от ANORBANK</h3><p>Рассказываем, как оплатить покупку по QR-коду там, где принимают Alipay+</p><small>2 марта 2026 · Блог</small></div></a>
+<div hidden id="empty">В этой рубрике пока нет публикаций <button class="line">Показать все новости<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div></div></section>
+<section class="wrap" id="social"><div class="row"><h2>HUMO в социальных сетях</h2><div class="links"><a class="line" href="https://www.instagram.com/humo_card/">Instagram<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="line" href="https://t.me/humoofficial">Telegram<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></div>
+<div class="posts"><a href="https://www.instagram.com/humo_card/"><div></div><strong class="line"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="18" cy="6" r=".6"/></svg>Instagram</strong><p>Первые 20 моделей Bburago нашли своих владельцев. Листайте кадры с розыгрыша «Зимней гонки с HUMO»</p><svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a href="https://t.me/humoofficial"><div></div><strong class="line"><svg viewBox="0 0 24 24"><path d="M2 11 22 3l-4 18-7-5-4 3v-5zM7 14l9-6-5 8"/></svg>Telegram</strong><p>Собираетесь за границу? Рассказываем, как оплатить покупку по QR-коду через Alipay+ в приложении ANORBANK</p><svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a href="https://www.instagram.com/humo_card/"><div></div><strong class="line"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="18" cy="6" r=".6"/></svg>Instagram</strong><p>Карта осталась дома? Показываем, как настроить HUMOPay на смартфоне с Android и NFC</p><svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a href="https://t.me/humoofficial"><div></div><strong class="line"><svg viewBox="0 0 24 24"><path d="M2 11 22 3l-4 18-7-5-4 3v-5zM7 14l9-6-5 8"/></svg>Telegram</strong><p>Выбираете терминал для магазина? Сравните модели для кассы и выездного обслуживания</p><svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></section>
+<section id="help"><div class="wrap"><div><h2>Чем можем помочь?</h2><p>Выберите вопрос или позвоните в контакт-центр HUMO</p><a href="tel:1114" class="call"><svg viewBox="0 0 24 24"><path d="M3 3h5l2 5-3 2q2 5 7 7l2-3 5 2v5Q4 21 3 3Z"/></svg>1114</a></div>
+<div class="choices"><a class="line" href="https://humocard.uz/ru/banks/documents/">Найти документ<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="line" href="https://humocard.uz/ru/business/terminals/">Получить терминал<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="line" href="https://humocard.uz/ru/card-holders/video/">Посмотреть инструкции<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="line" href="https://humocard.uz/ru/services/citizens/send/">Отправить обращение<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><button class="line status">Проверить статус<svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div></div></section>
+<footer><div class="wrap"><div class="columns">
+<div class="contacts"><img src="logo.png" alt="HUMO"><p>Национальная платёжная система Узбекистана</p><a href="tel:1114">Контакт-центр <b>1114</b></a><a href="tel:+998788888585">+998 78 888 85 85</a><a href="tel:+998712000888">+998 71 200 08 88</a><a href="mailto:info@nmpc.uz">info@nmpc.uz</a><p>100047, Узбекистан, Ташкент,<br>ул. Махтумкули, 178/1</p><div class="links"><a href="https://www.instagram.com/humo_card/">Instagram</a><a href="https://t.me/humoofficial">Telegram</a><span>YouTube</span></div></div>
+<div><h3>Держателям карт</h3><a class="" href="https://humocard.uz/ru/card-holders/">Карты HUMO</a><a class="" href="https://humocard.uz/ru/card-holders/humopay/">HUMOPay</a><a class="" href="#solutions">Кольца и стикеры</a><a class="" href="#promo">Акции</a><a class="" href="https://humocard.uz/ru/card-holders/video/">Инструкции</a><a class="" href="https://humocard.uz/ru/card-holders/sms/">SMS-информирование</a></div>
+<div><h3>Банкам и партнёрам</h3><a class="" href="https://humocard.uz/ru/banks/">Как подключиться</a><a class="" href="https://humocard.uz/ru/banks/documents/">Тарифы</a><a class="" href="https://humocard.uz/ru/banks/documents/">Реестр документов</a><a class="" href="https://humocard.uz/ru/banks/safety-requirements/">Технические требования</a><a class="" href="https://humocard.uz/ru/banks/technical/">Техническая документация</a><a class="" href="https://humocard.uz/ru/banks/logo/">Брендбук и логотипы</a></div>
+<div><h3>Бизнесу</h3><a class="" href="https://humocard.uz/ru/business/">Приём платежей</a><a class="" href="https://humocard.uz/ru/business/terminals/">Терминалы</a><a class="" href="https://humocard.uz/ru/business/onlayn-nkm/">Онлайн-ККМ</a><a class="" href="https://humocard.uz/ru/business/">Корпоративные карты</a><a class="" href="#promo3">HumoTech</a><a class="" href="#help">Поддержка бизнеса</a></div>
+<div><h3>Безопасность</h3><a class="" href="https://humocard.uz/ru/press_center/adverts/">Как защитить карту</a><a class="" href="https://humocard.uz/ru/press_center/adverts/">Как распознать мошенничество</a><a class="" href="https://humocard.uz/ru/card-holders/">Что делать при потере карты</a><a class="" href="https://humocard.uz/ru/banks/documents/">Документы</a><a class="" href="#help">Вопросы и ответы</a></div>
+<div><h3>Новости</h3><a class="" href="#news">Пресс-релизы</a><a class="" href="#news">Технические новости</a><a class="" href="#news">Блог</a><a class="" href="https://humocard.uz/ru/about/tender/">Тендеры и закупки</a><a class="" href="https://humocard.uz/ru/press_center/">Пресс-кит</a></div>
+<div><h3>О компании</h3><a class="" href="https://humocard.uz/ru/about/">О HUMO</a><a class="" href="https://humocard.uz/ru/corporate-management/controls/executive-agency/">Руководство</a><a class="" href="https://humocard.uz/ru/corporate-management/">Корпоративное управление</a><a class="" href="https://humocard.uz/ru/corporate-management/open-data/">Раскрытие информации</a><a class="" href="#about">Сердце компании</a><a class="" href="https://humocard.uz/ru/about/vacancies/">Карьера</a><a class="" href="https://humocard.uz/ru/contacts/">Контакты</a><a class="" href="https://humocard.uz/ru/contacts/requisites/">Реквизиты</a></div>
+</div><div class="legal"><span>© 2018–2026 АО «Национальный межбанковский процессинговый центр»</span><span>Политика конфиденциальности</span><button id="vision">Версия для слабовидящих</button></div></div></footer>
+<a id="toTop" href="#top" aria-label="Наверх" title="Наверх"><svg viewBox="0 0 24 24"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a>
+<button id="widget" aria-label="Помощь" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 5q0-2 3-2h12q3 0 3 3v9q0 3-3 3h-8l-6 4v-5q-1 0-1-2zM8 9h8m-8 4h5"/></svg><b>Помощь</b></button>
+<dialog><button aria-label="Закрыть" class="close">×</button><div class="panel"></div></dialog>
+</div><script src="home.js"></script><link rel="stylesheet" href="mobile-ui.css"><script src="mobile-ui.js"></script><aside id="screen-note"><img src="logo.png" alt="HUMO"><p>Откройте макет на компьютере с шириной окна от 1200 px или на смартфоне с шириной экрана от 360 до 480 px.</p><p>Чтобы посмотреть мобильную версию на компьютере, включите режим мобильного устройства в инструментах разработчика браузера и задайте ширину от 360 до 480 px.</p></aside>
+<script>matchMedia('(width < 360px),(480px < width < 1200px)').addEventListener('change',e=>{if(e.matches)document.querySelectorAll('dialog[open]').forEach(d=>d.close())})</script></html>

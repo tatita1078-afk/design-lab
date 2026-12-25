@@ -1,0 +1,30 @@
+:root{--smooth:cubic-bezier(.22,.65,.28,1)}
+.slides{display:grid;isolation:isolate}
+.slides .banner{grid-area:1/1;min-width:0;z-index:2}
+.slides .banner[inert]{z-index:0;visibility:hidden;pointer-events:none}
+.slides .banner.previous{z-index:1;visibility:visible}
+@media (prefers-reduced-motion:no-preference){
+  body :is(.cta button,.glass .tile,.product-card button,.stats-copy button,.home .btn,.home .line,.home .go,.pager button,.banklink,.filters button,.stories h3,.film i,footer a,footer button,.home #toTop),
+  body :is(.cta button,.tile div,.product-card button) svg:last-child path{
+    transition-duration:.42s;
+    transition-timing-function:var(--smooth)
+  }
+  .filters button,footer a,footer button{transition-property:background-color,color}
+  :is(.cta button,.stats-copy button,.home .btn)::before{transition:opacity .42s var(--smooth)}
+  .product-card .art,.home .posts a>div,.home .banklink img,.home .thumb:before{
+    transition-duration:.56s;transition-timing-function:var(--smooth)
+  }
+  .slides .banner:not([inert]){animation:reveal .54s ease-in-out}
+  .home dialog[open]{animation:panel-in .46s var(--smooth)}
+  .home dialog[open]::backdrop{animation:reveal .4s ease-out}
+  .home dialog.closing[open]{animation:panel-out .29s ease-in forwards}
+  .home dialog.closing[open]::backdrop{animation:reveal .29s ease-in reverse forwards}
+  .home dialog .panel{overflow:clip;overflow-clip-margin:4px}
+  .home #widget:not([hidden]),.home #toTop:not([hidden]){animation:panel-in .4s var(--smooth)}
+}
+@keyframes reveal{from{opacity:0}to{opacity:1}}
+@keyframes panel-in{from{opacity:0;transform:translateY(16px) scale(.986)}to{opacity:1;transform:none}}
+@keyframes panel-out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(10px) scale(.99)}}
+@media (prefers-reduced-motion:reduce){
+  body *,body *::before,body *::after,dialog::backdrop{transition:none!important;animation:none!important}
+}

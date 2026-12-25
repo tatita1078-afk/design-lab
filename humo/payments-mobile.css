@@ -1,0 +1,110 @@
+@media(max-width:767px){
+ html{scroll-padding:88px 0 calc(86px + env(safe-area-inset-bottom))}
+ body:has(dialog[open]){overflow:hidden}
+ body.glass main{height:80px}
+ .business{--gap:52px}
+ .business h2{font-size:clamp(28px,7.65vw,34px);line-height:1.08;margin-bottom:22px;text-wrap:balance}
+ .business .lead,.business .benefits-intro p{font-size:16px;margin-top:0;line-height:1.42}
+ .business .lead{margin-bottom:20px}
+ .business .back,.home #toTop,.home #widget,.business .dock button,.business .dock .btn{display:none}
+ .business .sub>button{display:none}
+ .business .sub>div{display:flex;gap:22px;margin:0 -16px 12px;padding:0 16px;overflow-x:auto;scroll-padding-inline:16px;scroll-snap-type:x proximity;overscroll-behavior-x:contain;scrollbar-width:none}
+ .business .sub a{display:flex;align-items:center;min-height:44px;flex:none;white-space:nowrap;scroll-snap-align:start;font-size:16px}
+ .business section.hero{margin-top:4px;background:linear-gradient(135deg,#faf5ea,#f1e4ce)}
+ .business .hero>div:first-child{padding:20px 20px 0}
+ .business .hero h1{font-size:clamp(29px,8.4vw,40px);line-height:1.04;letter-spacing:-.035em}
+ .business .hero p{font-size:16px;line-height:1.36;margin:12px 0 16px}
+ .business .hero .btn{min-height:52px;height:52px;font-size:17px}
+ .business .hero .life{aspect-ratio:1.15;mask-image:linear-gradient(transparent,#000 14%);background-size:auto 303%;background-position:right bottom}
+ .business .dock{position:static;margin-top:16px}
+ .business .dock>.wrap{width:100%;padding:0;box-shadow:none;background:transparent;border:none;backdrop-filter:none}
+ .business .dock>.wrap>div,.business #usage{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:0 16px;flex-wrap:nowrap}
+ .business #usage{margin:18px -16px 20px}
+ .business .dock a:not(.btn),.business #usage button{flex:none;white-space:nowrap;font-size:15px;padding:2px 16px 0;border-radius:30px}
+ .business .dock a:not(.btn){background:#f4f4f2}
+ .business .dock + section.wrap{margin-top:42px}
+ .business .benefits-intro{margin:0 0 14px;gap:4px}
+ .home footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+ .home dialog[open],.home dialog.application[open]{width:100%;max-width:100%;margin:auto 0 0;border-radius:26px 26px 0 0;padding:26px 20px calc(22px + env(safe-area-inset-bottom));max-height:90dvh;overflow:auto;overscroll-behavior:contain}
+ .home dialog[open] .grip:before{content:'';display:block;width:44px;height:4px;border-radius:4px;background:#ced3d6;position:absolute;top:10px;left:calc(50% - 22px)}
+ .home dialog .grip{position:absolute;inset:0 50px auto 50px;height:32px;touch-action:none}
+ .home dialog .business{padding:0}
+ .home dialog[open] .close{top:8px;right:8px;width:44px;height:44px;z-index:2}
+ .home dialog .panel{overflow:visible}
+ .home dialog h3{margin:8px 24px 18px 0}
+ .home .sheet-links a{display:flex;justify-content:space-between;min-height:52px;padding:8px 0;gap:8px;border-top:1px solid #e5e8e9;font-size:16px;text-decoration:none}
+ .sheet-links svg{flex:none}
+ .home #see-banks{margin-top:22px}
+ .home dialog :is(input,select,textarea){font-size:16px}
+ .home dialog .fields{gap:16px}
+ .business #banks .fields,#callback,#request .required-note{display:none}
+ .business .phone-apply{display:flex}
+ .business .phone-filter{display:flex;justify-content:space-between;gap:14px;background:white;border-radius:16px;padding:15px;text-align:left;font-weight:bold;width:100%}
+ .phone-filter span{flex:1}
+ .phone-filter small{display:block;font-size:14px;line-height:1.3;font-weight:400;color:#526370;margin-top:4px}
+ .phone-filter svg{flex:none}
+ .business #banks{padding-block:32px}
+ .business #count{margin:18px 0 12px}
+ .business .bankrow{min-height:64px}
+ .conditions{padding:20px}
+ .business #bankChoice{display:grid;grid-template-columns:1fr 80px;gap:18px 6px;text-align:left}
+ #bankChoice img{grid-area:1/2;width:78px}
+ #bankChoice .btn{grid-column:span 2}
+ .business :is(.benefits,.others,.resources){display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(84vw,360px);overflow-x:auto;margin-inline:-16px;gap:12px;padding:0 16px;scroll-padding-inline:16px;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+ .business :is(.benefits,.others,.resources)>*{scroll-snap-align:start;min-width:0;padding:18px}
+ .business .benefits>div{gap:16px}
+ .benefits small{font-size:14px;margin-bottom:9px}
+ .benefits p,.resources p{font-size:16px}
+ .business .others .crop{margin-bottom:16px}
+ .rail-dots{display:flex;justify-content:center;height:44px}
+ .business .rail-dots button{display:grid;place-items:center;width:44px}
+ .rail-dots button:before{content:'';width:8px;height:8px;border-radius:10px;background:#d9dedf;transition:width .28s}
+ .rail-dots button:disabled:before{width:24px;background:#b5a742}
+ .business section.wrap:has(.rail-dots)+section{margin-top:28px}
+ .business #thumbs{display:flex;overflow-x:auto;scrollbar-width:none;margin:0 -16px 20px;padding:0 16px;scroll-snap-type:x proximity;scroll-padding-inline:16px}
+ .business #thumbs button{flex:0 0 126px;font-size:14px;line-height:1.2;scroll-snap-align:start}
+ #thumbs i{aspect-ratio:1.42;background-size:205% auto}
+ #thumbs .u1{background-position:100% 12%}
+ #thumbs .u2{background-position:0 88%}
+ #machine{touch-action:pan-y pinch-zoom}
+ .picker{gap:16px}
+ #advice .bar{margin-top:12px}
+ .business .compare{display:none}
+ .mobile-table{display:grid;gap:2px;margin:20px 0 10px;border-radius:16px;overflow:hidden}
+ .mobile-table div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#f6f6f4;font-size:14px;line-height:1.35;padding:14px 10px;gap:10px}
+ .mobile-table div:first-child{background:#efe8d9}
+ .mobile-table b{grid-column:1/-1;font-size:15px}
+ .mobile-table span{overflow-wrap:anywhere;font-size:clamp(13px,3.8vw,15px)}
+ .mobile-table div{gap:8px 5px;padding-inline:8px}
+ .business .step-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+ .business .step-actions .tile{display:flex;align-items:start;flex-direction:column;justify-content:space-between;min-height:130px;gap:18px;padding:16px;font-size:16px}
+ .step-actions .tile div{width:100%}
+ .step-actions .tile svg:last-child{position:static}
+ .business .doc-nav{margin:0 0 12px;gap:5px}
+ .business .door{display:none}
+ .business .faq{gap:14px}
+ .business .faq summary{font-size:17px;padding:12px 0}
+ .business .resources .line{font-size:16px}
+ .home .columns button{min-height:48px}
+ .home footer a{min-height:44px;display:inline-flex;align-items:center}
+ .home footer [hidden]{display:none}
+}
+@media(max-width:767px) and (prefers-reduced-motion:no-preference){
+ .home dialog[open]{animation:slide-sheet .36s var(--smooth)}
+ .home dialog.closing[open]{animation:slide-sheet .25s ease-in reverse}
+ @keyframes slide-sheet{from{transform:translateY(100%)}to{transform:translateY(0)}}
+}
+
+.phone-lessons{display:none}
+@media(max-width:767px){
+ .business #videos .lesson{display:none}
+ .phone-lessons{display:grid;gap:18px}
+ .phone-lessons article{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:10px 12px;background:#f8f5ee;padding:18px 16px 16px;border-radius:22px}
+ .phone-lessons h3{font-size:19px;line-height:1.18;letter-spacing:-.02em}
+ .phone-lessons time{font-size:14px;color:#53636d;padding-top:2px}
+ .phone-lessons p{grid-column:1/-1;font-size:16px;margin:0 0 6px;line-height:1.4}
+ .business .lesson-preview{grid-column:1/-1;width:100%;aspect-ratio:16/9;display:grid;place-items:center;border-radius:14px;background-repeat:no-repeat;background-size:202% auto;background-position:0 10%}
+ .lesson-preview.hand{background-size:215% auto;background-position:100% 98%}
+ .lesson-preview.paper{background-size:230% auto;background-position:0 0}
+ .lesson-preview i{display:grid;place-items:center;color:white;font:22px Arial;background:#132d3e66;backdrop-filter:blur(10px);border:1px solid #ffffff99;border-radius:50%;width:58px;height:58px;padding-left:3px}
+}
