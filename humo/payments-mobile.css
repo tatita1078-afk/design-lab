@@ -1,3 +1,4 @@
+.business .phone-filter,.mobile-table{display:none}
 @media(max-width:767px){
  html{scroll-padding:88px 0 calc(86px + env(safe-area-inset-bottom))}
  body:has(dialog[open]){overflow:hidden}

@@ -20,7 +20,7 @@ document.addEventListener('click',e=>{
 })
 window.onkeydown=null
 const banners=all('.banner'), promo=get('#promo')
-let index=0, start
+let index=0
 banners.forEach((b,i)=>{b.inert=i!==0;b.hidden=false})
 const promoNav=document.createElement('div')
 promoNav.className='slide-nav'
@@ -51,11 +51,28 @@ promo.onkeydown=e=>{
  show(index+(e.key==='ArrowLeft'?-1:1))
  }
 }
-promo.ontouchstart=e=>start=e.touches[0].clientX
-promo.ontouchend=e=>{
- const dx=e.changedTouches[0].clientX-start
- if(Math.abs(dx)>55)show(index-Math.sign(dx))
-}
+const slides=promo.querySelector('.slides')
+let swipe=null, skipClick=false
+slides.addEventListener('dragstart',e=>e.preventDefault())
+slides.addEventListener('pointerdown',e=>{
+ skipClick=false
+ if(!e.isPrimary||e.button!==0){swipe=null;return}
+ swipe={id:e.pointerId,x:e.clientX,y:e.clientY}
+ e.target.setPointerCapture(e.pointerId)
+})
+slides.addEventListener('pointercancel',()=>{swipe=null})
+slides.addEventListener('pointerup',e=>{
+ if(!swipe||swipe.id!==e.pointerId)return
+ const dx=e.clientX-swipe.x,dy=e.clientY-swipe.y
+ swipe=null
+ if(Math.abs(dx)<36||Math.abs(dx)<Math.abs(dy)*1.25)return
+ skipClick=true
+ show(index-Math.sign(dx))
+})
+slides.addEventListener('click',e=>{
+ if(skipClick&&e.detail){e.preventDefault();e.stopPropagation()}
+ skipClick=false
+},true)
 function jump(){
  if(/^#promo[123]?$/.test(location.hash)){
  show(Number(location.hash.slice(6)||1)-1)
