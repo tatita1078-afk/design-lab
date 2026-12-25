@@ -1,0 +1,47 @@
+.solutions{background:#fff;color:#132d3e;padding:128px 0}
+.solutions h2,.catalogue{width:min(1368px,100% - 120px);margin:auto}
+.solutions h2{font-size:54px;letter-spacing:-.035em;line-height:1.1;margin-bottom:42px}
+.catalogue{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.product-card{grid-column:span 3;border-radius:26px;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;padding:30px 26px 0;box-sizing:border-box;background:linear-gradient(158deg,#f8f8f7 20%,#f2f2f0 72%,#eaeae8);min-height:354px}
+.product-card:first-child{grid-column:span 7;background:radial-gradient(ellipse at 100% 80%,#375263,transparent 60%),#132d3e;color:white;padding:38px 46% 36px 38px;min-height:318px}
+.product-card:nth-child(2){grid-column:span 5;background:radial-gradient(ellipse at 81% 105%,#e4cfaa,transparent 49%),linear-gradient(120deg,#fcf8ef,#f3ead8);padding:38px 49% 36px 32px;min-height:318px}
+.product-card:nth-child(4){background:linear-gradient(150deg,#faf8f5,#f0ebe3)}
+.product-card:nth-child(5){background:linear-gradient(150deg,#fcf9f3,#f3ebdc)}
+.product-card:nth-child(6){background:linear-gradient(150deg,#f7f7f6,#ebebe9)}
+.product-card small{display:block;font-size:16px;line-height:1.22;color:#565b60;margin-bottom:14px}
+.product-card h3{font-size:29px;letter-spacing:-.032em;margin:0;line-height:1.08}
+.product-card:nth-child(-n+2) h3{font-size:36px}
+.product-card p{font:18px/1.36 Muller,sans-serif;letter-spacing:-.008em;width:100%;max-width:none;text-wrap:pretty;color:#40505e;margin:14px 0 20px}
+.product-card:first-child p{color:#edf2f6}
+.product-card:first-child small{color:#f4d692}
+.product-card:nth-child(2) small{font-size:15px;white-space:nowrap}
+.product-card button{margin-top:auto;font-weight:bold;font-size:18px;display:flex;align-items:center;gap:10px;letter-spacing:-.018em;padding:0;text-align:left}
+.product-card button:after{content:"";position:absolute;inset:0}
+.product-card:nth-child(-n+2) button{border-radius:12px;background:#132d3e;color:white;padding:3px 22px 0;height:60px;flex-shrink:0}
+.product-card:first-child button{background:linear-gradient(105deg,#f9e7b2,#eac77f);color:#132d3e}
+.product-card button svg{margin-top:-3px}
+.art{width:var(--size);aspect-ratio:var(--ratio);position:relative;align-self:center;background:url(products.png) no-repeat;background-size:var(--zoom) auto;background-position:var(--x) var(--y);z-index:-1;pointer-events:none;transition:transform .35s ease}
+.product-card:nth-child(-n+2) .art{position:absolute}
+.product-card:nth-child(1) .art{right:1%;top:50%;translate:0 -50%;--size:42%;--ratio:530/467;--zoom:211.698%;--x:1%;--y:0%;mask-image:radial-gradient(ellipse 57% 67%,#000 73%,transparent),linear-gradient(transparent,#000 8%),linear-gradient(90deg,#000 85%,transparent);mask-composite:intersect}
+.product-card:nth-child(2) .art{right:2.88%;top:50%;translate:0 -50%;--size:41.73%;--ratio:1;background:url(bank.png) center/contain no-repeat;filter:saturate(.7)}
+.product-card:nth-child(2) h3{width:100%;text-wrap:balance}.product-card:nth-child(2) p{width:256px;max-width:105%;text-wrap:balance}
+.product-card:nth-child(3) .art{--size:224px;--ratio:532/447;--zoom:210.9%;--x:2%;--y:49.2%;margin:23px 0 18px}
+.product-card:nth-child(4) .art{--size:230px;--ratio:532/447;--zoom:210.9%;--x:95%;--y:49.2%;margin:20px 0 14px;mask-image:linear-gradient(transparent,#000 12%)}
+.product-card:nth-child(5) .art{--size:172px;--ratio:450/480;--zoom:249.33%;--x:8%;--y:100%;margin:22px 0 22px}
+.product-card:nth-child(6) .art{--size:260px;--ratio:640/480;--zoom:175.31%;--x:100%;--y:100%;margin:14px 0 19px}
+.product-card:hover .art{transform:translateY(-6px)}
+a,.product-card button{text-decoration:none}
+
+
+
+@media(prefers-reduced-motion:reduce){.product-card:hover .art{transform:none}}
+@media(max-width:1430px){.product-card{padding-inline:20px}.product-card:nth-child(2) small{white-space:normal}.product-card h3{font-size:26px}.product-card:nth-child(-n+2) h3{font-size:32px}.product-card .art{max-width:100%}}
+
+.product-card:nth-child(n+3) .art{margin-top:auto}
+.product-card:nth-child(n+3) button{position:absolute;inset:0;display:flex;justify-content:flex-end;align-items:flex-start;margin:0;padding:23px 22px;cursor:pointer;border-radius:inherit}
+
+
+
+
+.product-card:nth-child(2) button{background:none;border:0;transition:color .24s ease}
+@media(max-width:1430px){.product-card:nth-child(2){padding-inline:24px 47%}.product-card:nth-child(2) button{padding-inline:12px}}
