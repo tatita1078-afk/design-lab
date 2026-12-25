@@ -1,0 +1,40 @@
+#business-menu{display:none}
+@media(min-width:1200px){
+ header nav>a[aria-expanded=true]{color:#f1e19b}
+ header.light nav>a[aria-expanded=true]{color:#887916}
+ #business-menu{
+  display:block;position:absolute;top:100%;inset-inline:-30px;padding-top:10px;
+  white-space:normal;visibility:hidden;opacity:0;transform:translateY(-6px);
+  transition:opacity .24s,transform .28s,visibility .28s
+ }
+ #business-menu:not([inert]){visibility:visible;opacity:1;transform:none}
+ .business-panel{
+  display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:32px;padding:28px 30px;
+  max-height:calc(100dvh - 155px);overflow:auto;background:#fffffff7;backdrop-filter:blur(26px);
+  color:#233745;border-radius:22px;border:1px solid #23374520;box-shadow:0 12px 36px #132d3e15;
+  font:18px/1.35 Muller,sans-serif;letter-spacing:normal;text-align:left
+ }
+ .business-panel>div{display:grid;align-content:start;padding-top:6px}
+ .business-panel strong{font-size:23px;letter-spacing:-.03em;margin-bottom:12px}
+ .business-panel>div :is(a,span){padding:7px 0}
+ .business-panel>div span{color:#647581}
+ #business-menu .business-panel>div a:is(:hover,:focus-visible){color:#998621}
+ #business-menu .business-promo{
+  position:relative;display:flex;flex-direction:column;align-items:start;gap:12px;padding:28px 43% 26px 26px;
+  background:radial-gradient(ellipse at 100% 80%,#375263,transparent 65%),#132d3e;
+  border-radius:18px;color:white;overflow:hidden;font-size:16px
+ }
+ .business-promo b{font-size:clamp(25px,1.8vw,30px);line-height:1.09;letter-spacing:-.035em}
+ .business-promo em{display:flex;gap:8px;align-items:center;font-style:normal;font-weight:bold;color:#f1e19b;margin-top:auto}
+ .business-promo svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;transform:rotate(-45deg);transition:transform .35s}
+ .business-promo:after{
+  content:'';position:absolute;right:0;top:50%;translate:0 -50%;width:46%;aspect-ratio:530/467;
+  background:url(products.png) 1% 0/211.698% auto no-repeat;
+  mask-image:radial-gradient(ellipse 57% 67%,#000 73%,transparent),linear-gradient(transparent,#000 8%),linear-gradient(90deg,#000 85%,transparent);mask-composite:intersect;
+  transition:transform .45s
+ }
+ .business-promo:is(:hover,:focus-visible) svg{transform:none}
+ .business-promo:is(:hover,:focus-visible):after{transform:scale(1.045)}
+}
+@media(min-width:1200px) and (max-width:1450px){#business-menu{inset-inline:-20px}.business-panel{padding-inline:20px;gap:20px;font-size:17px}}
+@media(prefers-reduced-motion:reduce){#business-menu,.business-promo:after,.business-promo svg{transition:none}}

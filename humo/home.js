@@ -154,7 +154,7 @@ get('.product-card:nth-child(2) button').onclick=()=>location.href='https://humo
 get('#vision').onclick=()=>document.documentElement.classList.toggle('contrast')
 })()
 
-document.querySelector('.product-card:first-child button').onclick=()=>location.href='payments.html#pick'
+document.querySelector('.product-card:first-child button').onclick=()=>location.href='payments.html'
 document.querySelector('.actions .tile:nth-child(3)').onclick=()=>location.href='payments.html#steps'
 document.querySelectorAll('a[href="https://humocard.uz/ru/business/terminals/"]').forEach(a=>{if(a.textContent.includes('Получить'))a.href='payments.html#steps'})
 document.querySelectorAll('a[href="https://humocard.uz/ru/business/"]').forEach(a=>{if(a.textContent.includes('Приём'))a.href='payments.html'})
